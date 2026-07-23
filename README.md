@@ -44,4 +44,4 @@ Contiene las tablas finales con los resultados del análisis comercial.
 
 Este proyecto permitió aplicar SQL en un contexto de negocio, transformando datos de ventas en información estructurada para facilitar el análisis y la comunicación de resultados.
 
-![Resumen Ejecutivo de Ventas - Walmart](analisis_walmart.png)
+![Resumen Ejecutivo de Ventas - Walmart](analisis_walmart.png) 
